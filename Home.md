@@ -10,3 +10,7 @@ Other examples of design systems:
 * [Atlassian](https://atlassian.design/)
 * [Shopify](https://polaris.shopify.com/)
 * [Material Design 3](https://m3.material.io/)
+
+We want to get inspiration from these giants - and scale it down to something manageable - and flexible.
+
+_Can this Design System and Component Library allow for customization (choosing a theme) to adjust to different customers need?_
