@@ -4,4 +4,9 @@ So the Component Library is a very important part, but defining what and how is 
 
 Capgemini have many customers with an existing Design System and Component Library:
 
-* Equinor: [EDS](https://eds.equinor.com/0b0c666ab/p/238bf3-equinor-design-system), [Storybook](https://eds-storybook-react.azurewebsites.net/?path=/story/introduction--page)
+* [Equinor Design System](https://eds.equinor.com/0b0c666ab/p/238bf3-equinor-design-system), [Storybook](https://eds-storybook-react.azurewebsites.net/?path=/story/introduction--page)
+
+Other examples of design systems:
+* [Atlassian](https://atlassian.design/)
+* [Shopify](https://polaris.shopify.com/)
+* [Material Design 3](https://m3.material.io/)
