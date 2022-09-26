@@ -10,6 +10,7 @@ Other examples of design systems:
 * [Atlassian](https://atlassian.design/)
 * [Shopify](https://polaris.shopify.com/)
 * [Material Design 3](https://m3.material.io/)
+* [Carbon Design System](https://carbondesignsystem.com/)
 
 We want to get inspiration from these giants - and scale it down to something manageable - and flexible.
 
