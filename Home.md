@@ -13,4 +13,4 @@ Other examples of design systems:
 
 We want to get inspiration from these giants - and scale it down to something manageable - and flexible.
 
-_Can this Design System and Component Library allow for customization (choosing a theme) to adjust to different customers need?_
+_Can this Design System and Component Library allow for customization (choosing a theme) and adjust to different customers need?_
